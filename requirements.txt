@@ -1,0 +1,8 @@
+streamlit
+pypdf
+langchain
+langchain-google-genai
+python-dotenv
+pydantic
+google-genai
+pdfplumber
